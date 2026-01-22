@@ -1,0 +1,15 @@
+name: nullsec-logwatch
+version: 2.0.0
+
+authors:
+  - bad-antics
+
+description: Security log analyzer with pattern matching and threat detection
+
+crystal: ">= 1.0.0"
+
+license: Proprietary
+
+targets:
+  nullsec-logwatch:
+    main: logwatch.cr
